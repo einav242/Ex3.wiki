@@ -23,5 +23,9 @@ The required tests are inside the folder "tests" in the project.
 
 ![](https://user-images.githubusercontent.com/93386470/147480297-60814260-9ce0-43a5-aff3-57bf17721c6d.jpeg)
 
-
+Computer specification:
+Operating System: Windows 10 Home
+Processor: Intel (R) Core (TM) i7-8565U CPU
+Memory: 8.00 GB
+System type: 64-bit operating system, x64-based processor
 

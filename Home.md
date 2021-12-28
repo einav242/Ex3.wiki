@@ -13,7 +13,7 @@ And if not enabled a default that runs all the algorithms on all graphs A1-A5 an
 The required tests are inside the folder "tests" in the project.
 
 # Graph comparisons between Java and Python
-### (The units in the graphs are milliseconds)
+### (The units in the graphs are seconds)
 
 ![](https://user-images.githubusercontent.com/93386470/147480260-471c098f-aa7a-4289-9c3e-ba6f7ac6897a.jpeg)
 
